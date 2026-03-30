@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Швейная мастерская Нагимы — Шымкент</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .heading { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-[#f8f1e3] text-[#3a2f1f]">
+
+    <header class="bg-white shadow-sm border-b border-[#d4c4a8]">
+        <div class="max-w-5xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-[#c19a6b] rounded-2xl flex items-center justify-center text-white text-3xl">🧵</div>
+                <h1 class="heading text-3xl font-bold tracking-tight">Нагима</h1>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-16 bg-gradient-to-br from-[#f5e8d3] to-[#e8f0e0]">
+        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="heading text-5xl font-bold leading-none mb-6">
+                    Швейная мастерская<br>Нагимы в Шымкенте
+                </h2>
+                <p class="text-xl text-[#6b5a3f] mb-10">
+                    Принимаю заказы сама.<br>Шью и ремонтирую аккуратно, по-человечески.
+                </p>
+                <a href="tel:+77755520224" 
+                   class="inline-block bg-[#c19a6b] hover:bg-[#a67f54] text-white text-xl px-10 py-5 rounded-3xl font-medium transition">
+                    Позвонить: +7 775 552 02 24
+                </a>
+            </div>
+
+            <div class="relative">
+                <img src="nagima.jpeg" 
+                     alt="Нагима" 
+                     class="rounded-3xl shadow-2xl w-full">
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-6 py-20">
+        <div class="bg-white rounded-3xl p-10 md:p-16">
+            <img src="nagima.jpeg" alt="Нагима" class="w-52 h-52 rounded-3xl mx-auto mb-8 object-cover shadow-md">
+
+            <div class="text-center">
+                <h3 class="text-3xl font-medium mb-2">Нагима</h3>
+                <p class="text-[#8b6f47] mb-8">Швейная мастерская • Шымкент</p>
+
+                <div class="space-y-8 text-lg">
+                    <a href="tel:+77755520224" class="flex items-center justify-center gap-4 hover:text-[#c19a6b]">
+                        <i class="fas fa-phone text-2xl"></i>
+                        +7 775 552 02 24 (WhatsApp тоже)
+                    </a>
+                    <a href="https://go.2gis.com/VbFTn" target="_blank" class="flex items-center justify-center gap-4 hover:text-[#c19a6b]">
+                        <i class="fas fa-map-marker-alt text-2xl"></i>
+                        Адрес в 2GIS
+                    </a>
+                </div>
+
+                <button onclick="copyAll()" 
+                        class="mt-12 bg-[#f5e8d3] hover:bg-[#e8d9c0] px-10 py-4 rounded-3xl text-lg font-medium">
+                    Скопировать номер и адрес
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function copyAll() {
+            const text = "Нагима — швейная мастерская Шымкент\nТелефон: +7 775 552 02 24\nАдрес: https://go.2gis.com/VbFTn";
+            navigator.clipboard.writeText(text).then(() => {
+                alert("✅ Скопировано! Можно отправлять.");
+            });
+        }
+    </script>
+</body>
+</html>
